@@ -21,4 +21,5 @@ I typically use English, Japanese, and Traditional Chinese (Mandarin and Cantone
 
 <p align="right">
   <a href="mailto:pseudo.sudo.codes@gmail.com"><img src="https://static.vecteezy.com/system/resources/previews/022/484/516/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png" alt="gmail" width="40" height="40"/></a>
+  <a href="https://instagram.com/sud0codes"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1280px-Instagram_icon.png" alt="Instagram" width="40" height="40"/></a>
 </p>
