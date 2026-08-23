@@ -1,8 +1,8 @@
 <h1 align="center"><b> 💻 Hi, welcome to Sudo/修瞳's work! 💻 </b></h1>
 
 <p align="center">
-  <a href="https://github.com/shun4midx?tab=repositories"><img src="https://shun4midx.vercel.app/api/top-langs?username=shun4midx&show_icons=true&layout=compact&langs_count=10&locale=en&title_color=ff73e8&bg_color=110e45&border_color=ff73e8&text_color=94b1ff&custom_title=Sudo's%20Language%20Usage&exclude_repo=shun-github-readme-stats,FAI,CompMath,compmath-site,ntuos2026-mp0,ntuos2026-mp1,ntuos2026-mp2,ntuos2026-mp3,ntuos2026-mp4,TPL&hide=jupyter%20notebook"/></a>
-  <a href="https://github.com/shun4midx?tab=repositories"><img src="https://shun4midx.vercel.app/api/top-langs?username=shun4midx&show_icons=true&layout=compact&langs_count=10&locale=ja&title_color=ff73e8&bg_color=110e45&border_color=ff73e8&text_color=94b1ff&custom_title=修瞳が最もよく使う言語&exclude_repo=shun-github-readme-stats,FAI,CompMath,compmath-site,ntuos2026-mp0,ntuos2026-mp1,ntuos2026-mp2,ntuos2026-mp3,ntuos2026-mp4,TPL&hide=jupyter%20notebook"/></a>
+  <a href="https://github.com/shun4midx?tab=repositories"><img src="https://shun4midx-stats.vercel.app/api/top-langs?username=shun4midx&show_icons=true&layout=compact&langs_count=10&locale=en&title_color=ff73e8&bg_color=110e45&border_color=ff73e8&text_color=94b1ff&custom_title=Sudo's%20Language%20Usage&exclude_repo=shun-github-readme-stats,shun-github-stats-extended,FAI,CompMath,compmath-site,ntuos2026-mp0,ntuos2026-mp1,ntuos2026-mp2,ntuos2026-mp3,ntuos2026-mp4,TPL&hide=jupyter%20notebook"/></a>
+  <a href="https://github.com/shun4midx?tab=repositories"><img src="https://shun4midx-stats.vercel.app/api/top-langs?username=shun4midx&show_icons=true&layout=compact&langs_count=10&locale=ja&title_color=ff73e8&bg_color=110e45&border_color=ff73e8&text_color=94b1ff&custom_title=修瞳が最もよく使う言語&exclude_repo=shun-github-readme-stats,shun-github-stats-extended,FAI,CompMath,compmath-site,ntuos2026-mp0,ntuos2026-mp1,ntuos2026-mp2,ntuos2026-mp3,ntuos2026-mp4,TPL&hide=jupyter%20notebook"/></a>
 </p>
 
 ## Who is Sudo?
